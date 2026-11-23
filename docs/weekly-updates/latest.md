@@ -1,6 +1,6 @@
-# Weekly Learner Tech Digest - 2026-11-16
+# Weekly Learner Tech Digest - 2026-11-23
 
-Generated on 2026-11-16 10:55 UTC from official or maintained public feeds.
+Generated on 2026-11-23 12:10 UTC from official or maintained public feeds.
 
 Lookback window: last 10 days.
 
@@ -16,160 +16,219 @@ Lookback window: last 10 days.
 
 - **AI / ML / MLOps** (1 updates): Focus on model/API quality, evaluation, observability, cost, data safety, and responsible usage.
 - **AWS** (11 updates): Review IAM, cost impact, region availability, and how the service fits EC2/EKS/Lambda/S3 projects.
-- **Azure** (1 updates): Map the update to subscriptions, RBAC, AKS/App Service, Azure Monitor, and cost controls.
-- **Cloud Native** (1 updates): Connect the update to Kubernetes, platform engineering, CNCF projects, reliability, and production operations.
-- **Containers and Kubernetes** (5 updates): Practice the change with Docker, kubectl, Helm, ingress, probes, and rollback thinking.
-- **GitHub and DevOps** (12 updates): Check whether workflows, branch protection, pull requests, runners, or release automation should be improved.
+- **Azure** (6 updates): Map the update to subscriptions, RBAC, AKS/App Service, Azure Monitor, and cost controls.
+- **Azure and DevOps** (3 updates): Map the update to Azure DevOps, Git workflows, enterprise authentication, and release safety.
+- **Containers and Kubernetes** (8 updates): Practice the change with Docker, kubectl, Helm, ingress, probes, and rollback thinking.
+- **GitHub and DevOps** (11 updates): Check whether workflows, branch protection, pull requests, runners, or release automation should be improved.
 - **Google Cloud** (8 updates): Connect the update to projects, IAM, Cloud Run/GKE, Artifact Registry, and Cloud Operations.
-- **IaC and Automation** (1 updates): Think in Terraform/OpenTofu modules, state, plan review, drift, and safe rollback.
-- **Observability** (4 updates): Ask what metrics, logs, traces, dashboards, and alerts would prove the system is healthy.
+- **Observability** (7 updates): Ask what metrics, logs, traces, dashboards, and alerts would prove the system is healthy.
 
 ## Updates by Focus Area
 
 ### AI / ML / MLOps
 
-- [Introducing CNCF User Groups: Long-lived homes for End User collaboration](https://www.cncf.io/blog/2026/11/11/introducing-cncf-user-groups-long-lived-homes-for-end-user-collaboration/)
-  - Source: CNCF Blog | Published: 2026-11-11
+- [When a sync window closes: How Argo CD self-heal skipped the migration hook](https://www.cncf.io/blog/2026/11/20/when-a-sync-window-closes-how-argo-cd-self-heal-skipped-the-migration-hook/)
+  - Source: CNCF Blog | Published: 2026-11-20
   - What to learn: Focus on model/API quality, evaluation, observability, cost, data safety, and responsible usage.
   - Learner task: Connect this to AI API quality, evaluation, observability, data safety, latency, and cost.
 
 ### AWS
 
-- [Aurora PostgreSQL with express configuration now supported in CloudFormation](https://aws.amazon.com/about-aws/whats-new/2026/11/aurora-postgresql-cloudformation/)
-  - Source: AWS What's New | Published: 2026-11-13
+- [Amazon CloudWatch Query Studio now supports saved queries](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-query-studio-saved-queries)
+  - Source: AWS What's New | Published: 2026-11-21
   - What to learn: Review IAM, cost impact, region availability, and how the service fits EC2/EKS/Lambda/S3 projects.
   - Learner task: Create a mini note covering affected AWS service, IAM impact, cost impact, region impact, and one cleanup step.
-- [Grok 4.7 now available on Kiro in AWS GovCloud (US)](https://aws.amazon.com/about-aws/whats-new/2026/11/kiro-grok-4-7-aws-govcloud-us/)
-  - Source: AWS What's New | Published: 2026-11-13
+- [AWS Quick now supports plugins to bundle agents, skills, connectors and flows](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-plugins-bundle-agents-skills-connectors-flows/)
+  - Source: AWS What's New | Published: 2026-11-21
   - What to learn: Review IAM, cost impact, region availability, and how the service fits EC2/EKS/Lambda/S3 projects.
   - Learner task: Create a mini note covering affected AWS service, IAM impact, cost impact, region impact, and one cleanup step.
-- [Amazon RDS for Oracle reduces downtime for automatic minor version upgrades and scheduled maintenance](https://aws.amazon.com/about-aws/whats-new/2026/11/rds-oracle-reduces-maintenance-downtime-for-amvu-scheduled-upgrades/)
-  - Source: AWS What's New | Published: 2026-11-13
+- [Amazon CloudWatch Omni now supports Microsoft Azure platform logs, metrics and traces](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-microsoft-azure)
+  - Source: AWS What's New | Published: 2026-11-21
   - What to learn: Review IAM, cost impact, region availability, and how the service fits EC2/EKS/Lambda/S3 projects.
   - Learner task: Create a mini note covering affected AWS service, IAM impact, cost impact, region impact, and one cleanup step.
-- [AWS Security Hub CSPM now supports centralized configuration with AWS Organizations declarative policies](https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-cspm-org-policies/)
-  - Source: AWS What's New | Published: 2026-11-13
+- [AWS Quick launches a new web experience with updated browser extension and Microsoft 365 add-ins](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-launches-new-web-experience-updated-browser-extension-microsoft-365-add-ins/)
+  - Source: AWS What's New | Published: 2026-11-21
   - What to learn: Review IAM, cost impact, region availability, and how the service fits EC2/EKS/Lambda/S3 projects.
   - Learner task: Create a mini note covering affected AWS service, IAM impact, cost impact, region impact, and one cleanup step.
-- [Amazon Bedrock AgentCore Identity now supports OAuth 2.0 discovery URLs](https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-agentcore-oauth2-discovery/)
-  - Source: AWS What's New | Published: 2026-11-13
+- [Web Search on Amazon Bedrock expands language support and country-aware search](https://aws.amazon.com/about-aws/whats-new/2026/11/web-search-amazon-bedrock/)
+  - Source: AWS What's New | Published: 2026-11-21
   - What to learn: Review IAM, cost impact, region availability, and how the service fits EC2/EKS/Lambda/S3 projects.
   - Learner task: Create a mini note covering affected AWS service, IAM impact, cost impact, region impact, and one cleanup step.
-- [AWS Batch on Amazon EKS adds Linux capabilities, seccomp, and pod-level settings](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-batch-eks-security-context/)
-  - Source: AWS What's New | Published: 2026-11-13
+- [Build more capable automations through chat with Flows in AWS Quick](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-flows-automations-chat/)
+  - Source: AWS What's New | Published: 2026-11-20
   - What to learn: Review IAM, cost impact, region availability, and how the service fits EC2/EKS/Lambda/S3 projects.
   - Learner task: Create a mini note covering affected AWS service, IAM impact, cost impact, region impact, and one cleanup step.
-- [AWS Secrets Manager now supports cross-account replication](https://aws.amazon.com/about-aws/whats-new/2026/11/secrets-manager-cross-account/)
-  - Source: AWS What's New | Published: 2026-11-13
+- [Amazon RDS for Oracle now supports Primary Endpoint](https://aws.amazon.com/about-aws/whats-new/2026/11/rds-oracle-primary-endpoint-v2/)
+  - Source: AWS What's New | Published: 2026-11-20
   - What to learn: Review IAM, cost impact, region availability, and how the service fits EC2/EKS/Lambda/S3 projects.
   - Learner task: Create a mini note covering affected AWS service, IAM impact, cost impact, region impact, and one cleanup step.
-- [Amazon SageMaker Unified Studio now supports layout customization for designations](https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-studio-layout-customization/)
-  - Source: AWS What's New | Published: 2026-11-13
+- [AWS Lambda now publishes Event Function state change events to Amazon EventBridge](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-function-state-events/)
+  - Source: AWS What's New | Published: 2026-11-20
   - What to learn: Review IAM, cost impact, region availability, and how the service fits EC2/EKS/Lambda/S3 projects.
   - Learner task: Create a mini note covering affected AWS service, IAM impact, cost impact, region impact, and one cleanup step.
-- [CNCF Recognizes Cloud Native Champions in 2026 Community Awards](https://www.cncf.io/announcements/2026/11/12/cncf-recognizes-cloud-native-champions-in-2026-community-awards/)
-  - Source: CNCF Blog | Published: 2026-11-12
+- [AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances](https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/)
+  - Source: AWS News Blog | Published: 2026-11-18
   - What to learn: Review IAM, cost impact, region availability, and how the service fits EC2/EKS/Lambda/S3 projects.
   - Learner task: Create a mini note covering affected AWS service, IAM impact, cost impact, region impact, and one cleanup step.
-- [Test your applications against AWS locally with AWS Emulator](https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/)
-  - Source: AWS News Blog | Published: 2026-11-11
+- [Four Continents, Four New AWS Heroes: Closing Out 2026](https://aws.amazon.com/blogs/aws/four-continents-four-new-aws-heroes-closing-out-2026/)
+  - Source: AWS News Blog | Published: 2026-11-17
   - What to learn: Review IAM, cost impact, region availability, and how the service fits EC2/EKS/Lambda/S3 projects.
   - Learner task: Create a mini note covering affected AWS service, IAM impact, cost impact, region impact, and one cleanup step.
-- [AWS Weekly Roundup: AgentCore Runtime V2, Amazon DynamoDB bulk put items, and more (November 9, 2026)](https://aws.amazon.com/blogs/aws/aws-weekly-roundup-agentcore-runtime-v2-amazon-dynamodb-bulk-put-items-and-more-november-9-2026/)
-  - Source: AWS News Blog | Published: 2026-11-09
+- [AWS Weekly Roundup: AWS Nitro Sandboxes, AWS Emulator, and more (November 16, 2026)](https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-and-more-november-16-2026/)
+  - Source: AWS News Blog | Published: 2026-11-16
   - What to learn: Review IAM, cost impact, region availability, and how the service fits EC2/EKS/Lambda/S3 projects.
   - Learner task: Create a mini note covering affected AWS service, IAM impact, cost impact, region impact, and one cleanup step.
 
 ### Azure
 
-- [Building the next generation of multimodal AI experiences with fal in Microsoft Foundry](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032)
-  - Source: Azure Blog | Published: 2026-11-06
+- [Microsoft and Oracle bring agentic AI into flow of enterprise work](https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/)
+  - Source: Azure Blog | Published: 2026-11-17
+  - What to learn: Map the update to subscriptions, RBAC, AKS/App Service, Azure Monitor, and cost controls.
+  - Learner task: Map this to Azure identity, resource groups, monitoring, pricing, and one hands-on Azure lab idea.
+- [Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations](https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/)
+  - Source: Azure Blog | Published: 2026-11-17
+  - What to learn: Map the update to subscriptions, RBAC, AKS/App Service, Azure Monitor, and cost controls.
+  - Learner task: Map this to Azure identity, resource groups, monitoring, pricing, and one hands-on Azure lab idea.
+- [Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI](https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/)
+  - Source: Azure Blog | Published: 2026-11-17
+  - What to learn: Map the update to subscriptions, RBAC, AKS/App Service, Azure Monitor, and cost controls.
+  - Learner task: Map this to Azure identity, resource groups, monitoring, pricing, and one hands-on Azure lab idea.
+- [Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era](https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/)
+  - Source: Azure Blog | Published: 2026-11-17
+  - What to learn: Map the update to subscriptions, RBAC, AKS/App Service, Azure Monitor, and cost controls.
+  - Learner task: Map this to Azure identity, resource groups, monitoring, pricing, and one hands-on Azure lab idea.
+- [Continuous improvement comes to Microsoft Foundry](https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/)
+  - Source: Azure Blog | Published: 2026-11-17
+  - What to learn: Map the update to subscriptions, RBAC, AKS/App Service, Azure Monitor, and cost controls.
+  - Learner task: Map this to Azure identity, resource groups, monitoring, pricing, and one hands-on Azure lab idea.
+- [Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent](https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/)
+  - Source: Azure Blog | Published: 2026-11-17
   - What to learn: Map the update to subscriptions, RBAC, AKS/App Service, Azure Monitor, and cost controls.
   - Learner task: Map this to Azure identity, resource groups, monitoring, pricing, and one hands-on Azure lab idea.
 
-### Cloud Native
+### Azure and DevOps
 
-- [Platform engineering needs to become more human…and less](https://www.cncf.io/blog/2026/11/11/platform-engineering-needs-to-become-more-humanand-less/)
-  - Source: CNCF Blog | Published: 2026-11-11
-  - What to learn: Connect the update to Kubernetes, platform engineering, CNCF projects, reliability, and production operations.
-  - Learner task: Connect this to CNCF tools, platform engineering, reliability, Kubernetes operations, and one lab idea.
+- [Copilot Code Reviews for Azure Repos is generally available](https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available/)
+  - Source: Microsoft DevOps Blog | Published: 2026-11-20
+  - What to learn: Map the update to Azure DevOps, Git workflows, enterprise authentication, and release safety.
+  - Learner task: Write where this fits in a CI/CD workflow and one interview question about release safety or collaboration.
+- [Azure DevOps integration with the GitHub Copilot app (public preview)](https://devblogs.microsoft.com/devops/azure-devops-integration-with-the-github-copilot-app-public-preview/)
+  - Source: Microsoft DevOps Blog | Published: 2026-11-19
+  - What to learn: Map the update to Azure DevOps, Git workflows, enterprise authentication, and release safety.
+  - Learner task: Write where this fits in a CI/CD workflow and one interview question about release safety or collaboration.
+- [Azure DevOps and GitHub: Start Your Agentic Journey Where You Are](https://devblogs.microsoft.com/devops/azure-devops-and-github-start-your-agentic-journey-where-you-are/)
+  - Source: Microsoft DevOps Blog | Published: 2026-11-17
+  - What to learn: Map the update to Azure DevOps, Git workflows, enterprise authentication, and release safety.
+  - Learner task: Write where this fits in a CI/CD workflow and one interview question about release safety or collaboration.
 
 ### Containers and Kubernetes
 
-- [Gang scheduling and topology-aware placement for AI training in Kubernetes](https://www.cncf.io/blog/2026/11/12/gang-scheduling-and-topology-aware-placement-for-ai-training-in-kubernetes/)
-  - Source: CNCF Blog | Published: 2026-11-12
+- [Docker patches Java4Shell and the NGINX HTTP/2 with Docker Hardened Images](https://www.docker.com/blog/docker-patches-java4shell-and-the-nginx-http-2-with-docker-hardened-images/)
+  - Source: Docker Blog | Published: 2026-11-19
   - What to learn: Practice the change with Docker, kubectl, Helm, ingress, probes, and rollback thinking.
   - Learner task: Turn this into a kubectl, Docker, Helm, ingress, rollback, or troubleshooting practice task.
-- [Meta Wins CNCF End User Case Study Contest for Accelerating AI Infrastructure Deployments From Hours to Minutes](https://www.cncf.io/announcements/2026/11/11/meta-wins-cncf-end-user-case-study-contest-for-accelerating-ai-infrastructure-deployments-from-hours-to-minutes/)
-  - Source: CNCF Blog | Published: 2026-11-11
+- [Meet the New Docker: Built to Run on Trust](https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/)
+  - Source: Docker Blog | Published: 2026-11-19
   - What to learn: Practice the change with Docker, kubectl, Helm, ingress, probes, and rollback thinking.
   - Learner task: Turn this into a kubectl, Docker, Helm, ingress, rollback, or troubleshooting practice task.
-- [CNCF Welcomes Adyen as Platinum End User Member to Advance Open Source Financial Infrastructure](https://www.cncf.io/announcements/2026/11/11/cncf-welcomes-adyen-as-platinum-end-user-member-to-advance-open-source-financial-infrastructure/)
-  - Source: CNCF Blog | Published: 2026-11-11
+- [How to support your app on Kubernetes environments you don’t control](https://www.cncf.io/blog/2026/11/19/how-to-support-your-app-on-kubernetes-environments-you-dont-control/)
+  - Source: CNCF Blog | Published: 2026-11-19
   - What to learn: Practice the change with Docker, kubectl, Helm, ingress, probes, and rollback thinking.
   - Learner task: Turn this into a kubectl, Docker, Helm, ingress, rollback, or troubleshooting practice task.
-- [OpenShell on Kubernetes: A guide for platform engineers](https://www.cncf.io/blog/2026/11/11/openshell-on-kubernetes-a-guide-for-platform-engineers/)
-  - Source: CNCF Blog | Published: 2026-11-11
+- [The Trust Layer: Securing Agentic AI with Docker AI Governance](https://www.docker.com/blog/agentic-ai-security-docker-governance/)
+  - Source: Docker Blog | Published: 2026-11-18
   - What to learn: Practice the change with Docker, kubectl, Helm, ingress, probes, and rollback thinking.
   - Learner task: Turn this into a kubectl, Docker, Helm, ingress, rollback, or troubleshooting practice task.
-- [Donating KubeRay to CNCF](https://www.cncf.io/blog/2026/11/10/donating-kuberay-to-cncf/)
-  - Source: CNCF Blog | Published: 2026-11-10
+- [Optimizing Kubernetes admission control: Where Kyverno’s CEL admission cost actually goes](https://www.cncf.io/blog/2026/11/18/optimizing-kubernetes-admission-control-where-kyvernos-cel-admission-cost-actually-goes/)
+  - Source: CNCF Blog | Published: 2026-11-18
+  - What to learn: Practice the change with Docker, kubectl, Helm, ingress, probes, and rollback thinking.
+  - Learner task: Turn this into a kubectl, Docker, Helm, ingress, rollback, or troubleshooting practice task.
+- [Your runtime security tool is not your baseline: Silos dressed as autonomy in cloud native teams](https://www.cncf.io/blog/2026/11/16/your-runtime-security-tool-is-not-your-baseline-silos-dressed-as-autonomy-in-cloud-native-teams/)
+  - Source: CNCF Blog | Published: 2026-11-17
+  - What to learn: Practice the change with Docker, kubectl, Helm, ingress, probes, and rollback thinking.
+  - Learner task: Turn this into a kubectl, Docker, Helm, ingress, rollback, or troubleshooting practice task.
+- [Scheduling the removal of the kube-proxy IPVS backend](https://kubernetes.io/blog/2026/11/16/ipvs-removal/)
+  - Source: Kubernetes Blog | Published: 2026-11-16
+  - What to learn: Practice the change with Docker, kubectl, Helm, ingress, probes, and rollback thinking.
+  - Learner task: Turn this into a kubectl, Docker, Helm, ingress, rollback, or troubleshooting practice task.
+- [Give sandboxed agents live web access with the Firecrawl kit for Docker Sandboxes](https://www.docker.com/blog/docker-sandboxes-firecrawl-web-access/)
+  - Source: Docker Blog | Published: 2026-11-16
   - What to learn: Practice the change with Docker, kubectl, Helm, ingress, probes, and rollback thinking.
   - Learner task: Turn this into a kubectl, Docker, Helm, ingress, rollback, or troubleshooting practice task.
 
 ### GitHub and DevOps
 
-- [Upcoming deprecation of selected GitHub Copilot models in December](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december)
-  - Source: GitHub Changelog | Published: 2026-11-13
+- [Security advisory permissions are now generally available](https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available)
+  - Source: GitHub Changelog | Published: 2026-11-20
   - What to learn: Check whether workflows, branch protection, pull requests, runners, or release automation should be improved.
   - Learner task: Write where this fits in a CI/CD workflow and one interview question about release safety or collaboration.
-- [GitHub Enterprise Server support in the GitHub Copilot app](https://github.blog/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app)
-  - Source: GitHub Changelog | Published: 2026-11-13
+- [GitHub Enterprise Server 3.23 release candidate](https://github.blog/changelog/2026-11-20-github-enterprise-server-3-23-release-candidate)
+  - Source: GitHub Changelog | Published: 2026-11-20
   - What to learn: Check whether workflows, branch protection, pull requests, runners, or release automation should be improved.
   - Learner task: Write where this fits in a CI/CD workflow and one interview question about release safety or collaboration.
-- [Gemini 4 Hydrogen in GitHub Copilot](https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot)
-  - Source: GitHub Changelog | Published: 2026-11-13
+- [Pin your favorite repositories to your dashboard](https://github.blog/changelog/2026-11-20-pin-your-favorite-repositories-to-your-dashboard)
+  - Source: GitHub Changelog | Published: 2026-11-20
   - What to learn: Check whether workflows, branch protection, pull requests, runners, or release automation should be improved.
   - Learner task: Write where this fits in a CI/CD workflow and one interview question about release safety or collaboration.
-- [Manage AI Scan for repositories using the REST API](https://github.blog/changelog/2026-11-13-manage-ai-scan-for-repositories-using-the-rest-api)
-  - Source: GitHub Changelog | Published: 2026-11-13
+- [GitHub Desktop now supports multiple accounts per host](https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host)
+  - Source: GitHub Changelog | Published: 2026-11-20
   - What to learn: Check whether workflows, branch protection, pull requests, runners, or release automation should be improved.
   - Learner task: Write where this fits in a CI/CD workflow and one interview question about release safety or collaboration.
-- [GitHub availability report: October 2026](https://github.blog/news-insights/company-news/github-availability-report-october-2026/)
-  - Source: GitHub Blog | Published: 2026-11-13
+- [Improvements on the pull request overview in public preview](https://github.blog/changelog/2026-11-19-improvements-on-the-pull-request-overview-in-public-preview)
+  - Source: GitHub Changelog | Published: 2026-11-20
   - What to learn: Check whether workflows, branch protection, pull requests, runners, or release automation should be improved.
   - Learner task: Write where this fits in a CI/CD workflow and one interview question about release safety or collaboration.
-- [Build once, run on any agent: A practical guide to agent skills](https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/)
-  - Source: GitHub Blog | Published: 2026-11-12
+- [Enterprise Live Migrations from Azure DevOps generally available](https://github.blog/changelog/2026-11-19-enterprise-live-migrations-from-azure-devops-generally-available)
+  - Source: GitHub Changelog | Published: 2026-11-19
   - What to learn: Check whether workflows, branch protection, pull requests, runners, or release automation should be improved.
   - Learner task: Write where this fits in a CI/CD workflow and one interview question about release safety or collaboration.
-- [Actions for ARM32 Linux & Windows retirement](https://github.blog/changelog/2026-11-12-actions-for-arm32-linux-windows-retirement)
-  - Source: GitHub Changelog | Published: 2026-11-12
+- [Red Hat Enterprise Linux runner images now generally available](https://github.blog/changelog/2026-11-19-red-hat-enterprise-linux-runner-images-now-generally-available)
+  - Source: GitHub Changelog | Published: 2026-11-19
   - What to learn: Check whether workflows, branch protection, pull requests, runners, or release automation should be improved.
   - Learner task: Write where this fits in a CI/CD workflow and one interview question about release safety or collaboration.
-- [Secret scanning detects Cloudflare service tokens](https://github.blog/changelog/2026-11-12-secret-scanning-adds-a-detector-for-cloudflare)
-  - Source: GitHub Changelog | Published: 2026-11-12
+- [The best things in open source are built together](https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/)
+  - Source: GitHub Blog | Published: 2026-11-19
   - What to learn: Check whether workflows, branch protection, pull requests, runners, or release automation should be improved.
   - Learner task: Write where this fits in a CI/CD workflow and one interview question about release safety or collaboration.
-- [Public monitoring alerts now have direct links](https://github.blog/changelog/2026-11-12-public-monitoring-alerts-now-have-direct-links)
-  - Source: GitHub Changelog | Published: 2026-11-12
+- [S3 audit log streaming with OpenID Connect expands to GHE.com](https://github.blog/changelog/2026-11-19-s3-audit-log-streaming-with-openid-connect-expands-to-ghe-com)
+  - Source: GitHub Changelog | Published: 2026-11-19
   - What to learn: Check whether workflows, branch protection, pull requests, runners, or release automation should be improved.
   - Learner task: Write where this fits in a CI/CD workflow and one interview question about release safety or collaboration.
-- [Issue types and fields are available for personal accounts](https://github.blog/changelog/2026-11-11-issue-types-and-fields-are-available-for-personal-accounts)
-  - Source: GitHub Changelog | Published: 2026-11-11
+- [Maintainers don’t need more AI bug reports. They need fixes.](https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/)
+  - Source: GitHub Blog | Published: 2026-11-17
   - What to learn: Check whether workflows, branch protection, pull requests, runners, or release automation should be improved.
   - Learner task: Write where this fits in a CI/CD workflow and one interview question about release safety or collaboration.
-- [Git security vulnerabilities announced](https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/)
-  - Source: GitHub Blog | Published: 2026-11-10
-  - What to learn: Check whether workflows, branch protection, pull requests, runners, or release automation should be improved.
-  - Learner task: Write where this fits in a CI/CD workflow and one interview question about release safety or collaboration.
-- [Beyond code generation: A developer’s guide to agentic engineering](https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/)
-  - Source: GitHub Blog | Published: 2026-11-06
+- [Building the Agent Host Protocol for sessions that continue across devices](https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/)
+  - Source: GitHub Blog | Published: 2026-11-17
   - What to learn: Check whether workflows, branch protection, pull requests, runners, or release automation should be improved.
   - Learner task: Write where this fits in a CI/CD workflow and one interview question about release safety or collaboration.
 
 ### Google Cloud
 
+- [November 21, 2026](https://docs.cloud.google.com/release-notes#November_21_2026)
+  - Source: Google Cloud Release Notes | Published: 2026-11-21
+  - What to learn: Connect the update to projects, IAM, Cloud Run/GKE, Artifact Registry, and Cloud Operations.
+  - Learner task: Map this to GCP projects, service accounts, networking, deployment option, and one Cloud Run or GKE lab idea.
+- [November 20, 2026](https://docs.cloud.google.com/release-notes#November_20_2026)
+  - Source: Google Cloud Release Notes | Published: 2026-11-20
+  - What to learn: Connect the update to projects, IAM, Cloud Run/GKE, Artifact Registry, and Cloud Operations.
+  - Learner task: Map this to GCP projects, service accounts, networking, deployment option, and one Cloud Run or GKE lab idea.
+- [November 19, 2026](https://docs.cloud.google.com/release-notes#November_19_2026)
+  - Source: Google Cloud Release Notes | Published: 2026-11-19
+  - What to learn: Connect the update to projects, IAM, Cloud Run/GKE, Artifact Registry, and Cloud Operations.
+  - Learner task: Map this to GCP projects, service accounts, networking, deployment option, and one Cloud Run or GKE lab idea.
+- [November 18, 2026](https://docs.cloud.google.com/release-notes#November_18_2026)
+  - Source: Google Cloud Release Notes | Published: 2026-11-18
+  - What to learn: Connect the update to projects, IAM, Cloud Run/GKE, Artifact Registry, and Cloud Operations.
+  - Learner task: Map this to GCP projects, service accounts, networking, deployment option, and one Cloud Run or GKE lab idea.
+- [November 17, 2026](https://docs.cloud.google.com/release-notes#November_17_2026)
+  - Source: Google Cloud Release Notes | Published: 2026-11-17
+  - What to learn: Connect the update to projects, IAM, Cloud Run/GKE, Artifact Registry, and Cloud Operations.
+  - Learner task: Map this to GCP projects, service accounts, networking, deployment option, and one Cloud Run or GKE lab idea.
+- [November 16, 2026](https://docs.cloud.google.com/release-notes#November_16_2026)
+  - Source: Google Cloud Release Notes | Published: 2026-11-16
+  - What to learn: Connect the update to projects, IAM, Cloud Run/GKE, Artifact Registry, and Cloud Operations.
+  - Learner task: Map this to GCP projects, service accounts, networking, deployment option, and one Cloud Run or GKE lab idea.
 - [November 15, 2026](https://docs.cloud.google.com/release-notes#November_15_2026)
   - Source: Google Cloud Release Notes | Published: 2026-11-15
   - What to learn: Connect the update to projects, IAM, Cloud Run/GKE, Artifact Registry, and Cloud Operations.
@@ -178,54 +237,35 @@ Lookback window: last 10 days.
   - Source: Google Cloud Release Notes | Published: 2026-11-14
   - What to learn: Connect the update to projects, IAM, Cloud Run/GKE, Artifact Registry, and Cloud Operations.
   - Learner task: Map this to GCP projects, service accounts, networking, deployment option, and one Cloud Run or GKE lab idea.
-- [November 13, 2026](https://docs.cloud.google.com/release-notes#November_13_2026)
-  - Source: Google Cloud Release Notes | Published: 2026-11-13
-  - What to learn: Connect the update to projects, IAM, Cloud Run/GKE, Artifact Registry, and Cloud Operations.
-  - Learner task: Map this to GCP projects, service accounts, networking, deployment option, and one Cloud Run or GKE lab idea.
-- [November 12, 2026](https://docs.cloud.google.com/release-notes#November_12_2026)
-  - Source: Google Cloud Release Notes | Published: 2026-11-12
-  - What to learn: Connect the update to projects, IAM, Cloud Run/GKE, Artifact Registry, and Cloud Operations.
-  - Learner task: Map this to GCP projects, service accounts, networking, deployment option, and one Cloud Run or GKE lab idea.
-- [November 11, 2026](https://docs.cloud.google.com/release-notes#November_11_2026)
-  - Source: Google Cloud Release Notes | Published: 2026-11-11
-  - What to learn: Connect the update to projects, IAM, Cloud Run/GKE, Artifact Registry, and Cloud Operations.
-  - Learner task: Map this to GCP projects, service accounts, networking, deployment option, and one Cloud Run or GKE lab idea.
-- [November 10, 2026](https://docs.cloud.google.com/release-notes#November_10_2026)
-  - Source: Google Cloud Release Notes | Published: 2026-11-10
-  - What to learn: Connect the update to projects, IAM, Cloud Run/GKE, Artifact Registry, and Cloud Operations.
-  - Learner task: Map this to GCP projects, service accounts, networking, deployment option, and one Cloud Run or GKE lab idea.
-- [November 09, 2026](https://docs.cloud.google.com/release-notes#November_09_2026)
-  - Source: Google Cloud Release Notes | Published: 2026-11-09
-  - What to learn: Connect the update to projects, IAM, Cloud Run/GKE, Artifact Registry, and Cloud Operations.
-  - Learner task: Map this to GCP projects, service accounts, networking, deployment option, and one Cloud Run or GKE lab idea.
-- [November 08, 2026](https://docs.cloud.google.com/release-notes#November_08_2026)
-  - Source: Google Cloud Release Notes | Published: 2026-11-08
-  - What to learn: Connect the update to projects, IAM, Cloud Run/GKE, Artifact Registry, and Cloud Operations.
-  - Learner task: Map this to GCP projects, service accounts, networking, deployment option, and one Cloud Run or GKE lab idea.
-
-### IaC and Automation
-
-- [v1.17.2](https://github.com/hashicorp/terraform/releases/tag/v1.17.2)
-  - Source: Terraform Releases | Published: 2026-11-11
-  - What to learn: Think in Terraform/OpenTofu modules, state, plan review, drift, and safe rollback.
-  - Learner task: Write the Terraform/OpenTofu state, plan, module, drift, and rollback angle for this update.
 
 ### Observability
 
+- [From AI agents to fishing dashboards: The latest stories from Unprompted, the Grafana Labs engineering blog](https://grafana.com/blog/from-ai-agents-to-fishing-dashboards-the-latest-stories-from-unprompted/)
+  - Source: Grafana Blog | Published: 2026-11-20
+  - What to learn: Ask what metrics, logs, traces, dashboards, and alerts would prove the system is healthy.
+  - Learner task: Define one metric, one log, one trace, and one alert that would prove this is working.
+- [Grafana Labs’ First Executive Briefing Center Coming to Ginza](https://grafana.com/blog/grafana-labs-ebc1/)
+  - Source: Grafana Blog | Published: 2026-11-19
+  - What to learn: Ask what metrics, logs, traces, dashboards, and alerts would prove the system is healthy.
+  - Learner task: Define one metric, one log, one trace, and one alert that would prove this is working.
+- [Bring charts, queries, and context into one shareable document: Introducing Grafana Notebooks](https://grafana.com/blog/bring-charts-queries-and-context-into-one-shareable-document-introducing-grafana-notebooks/)
+  - Source: Grafana Blog | Published: 2026-11-19
+  - What to learn: Ask what metrics, logs, traces, dashboards, and alerts would prove the system is healthy.
+  - Learner task: Define one metric, one log, one trace, and one alert that would prove this is working.
+- [ObservabilityCON on the Road: New sessions coming to you in 2027](https://grafana.com/blog/observabilitycon-on-the-road-new-sessions-coming-to-you-in-2027/)
+  - Source: Grafana Blog | Published: 2026-11-18
+  - What to learn: Ask what metrics, logs, traces, dashboards, and alerts would prove the system is healthy.
+  - Learner task: Define one metric, one log, one trace, and one alert that would prove this is working.
+- [Find the log line that matters faster with full-text search in Grafana Cloud Logs](https://grafana.com/blog/find-the-log-line-that-matters-faster-with-full-text-search-in-grafana-cloud-logs/)
+  - Source: Grafana Blog | Published: 2026-11-17
+  - What to learn: Ask what metrics, logs, traces, dashboards, and alerts would prove the system is healthy.
+  - Learner task: Define one metric, one log, one trace, and one alert that would prove this is working.
+- [Is your OpenTelemetry pipeline becoming a performance bottleneck?](https://www.cncf.io/blog/2026/11/17/is-your-opentelemetry-pipeline-becoming-a-performance-bottleneck/)
+  - Source: CNCF Blog | Published: 2026-11-17
+  - What to learn: Ask what metrics, logs, traces, dashboards, and alerts would prove the system is healthy.
+  - Learner task: Define one metric, one log, one trace, and one alert that would prove this is working.
 - [What's new in Pyroscope: profile more of your workflows, troubleshoot with AI agents, and more](https://grafana.com/blog/whats-new-in-pyroscope-profile-more-of-your-workflows-troubleshoot-with-ai-agents-and-more/)
   - Source: Grafana Blog | Published: 2026-11-13
-  - What to learn: Ask what metrics, logs, traces, dashboards, and alerts would prove the system is healthy.
-  - Learner task: Define one metric, one log, one trace, and one alert that would prove this is working.
-- [An early look at the Grafana UI refresh: Building a clearer, more consistent user experience](https://grafana.com/blog/an-early-look-at-the-grafana-ui-refresh-building-a-clearer-more-consistent-user-experience/)
-  - Source: Grafana Blog | Published: 2026-11-12
-  - What to learn: Ask what metrics, logs, traces, dashboards, and alerts would prove the system is healthy.
-  - Learner task: Define one metric, one log, one trace, and one alert that would prove this is working.
-- [Run cost-effective, always-on agents to monitor your environment: the engineering behind Watchers](https://grafana.com/blog/run-cost-effective-always-on-agents-to-monitor-your-environment-the-engineering-behind-watchers/)
-  - Source: Grafana Blog | Published: 2026-11-09
-  - What to learn: Ask what metrics, logs, traces, dashboards, and alerts would prove the system is healthy.
-  - Learner task: Define one metric, one log, one trace, and one alert that would prove this is working.
-- [Any agent anywhere: How to use Grafana Cloud with Claude, Cursor, and any other AI agent](https://grafana.com/blog/any-agent-anywhere-how-to-use-grafana-cloud-with-claude-cursor-and-any-other-ai-agent/)
-  - Source: Grafana Blog | Published: 2026-11-06
   - What to learn: Ask what metrics, logs, traces, dashboards, and alerts would prove the system is healthy.
   - Learner task: Define one metric, one log, one trace, and one alert that would prove this is working.
 
